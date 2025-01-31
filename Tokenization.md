@@ -1,0 +1,1 @@
+[Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models](https://aclanthology.org/2023.emnlp-main.614.pdf) - EMNLP 2023
