@@ -1,1 +1,1 @@
-new
+[People who frequently use ChatGPT for writing tasks are accurate and robust detectors of AI-generated text](https://arxiv.org/abs/2501.15654) - ACL 2025
