@@ -1,3 +1,5 @@
+[Parity-Aware Byte-Pair Encoding: Improving Cross-lingual Fairness in Tokenization](https://arxiv.org/abs/2508.04796) - arXiv 2025
+
 [Byte latent transformer: Patches scale better than tokens](https://arxiv.org/pdf/2412.09871) - ACL 2025
 
 [Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models](https://aclanthology.org/2023.emnlp-main.614.pdf) - EMNLP 2023
