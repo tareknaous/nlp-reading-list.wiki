@@ -1,5 +1,7 @@
 [Parity-Aware Byte-Pair Encoding: Improving Cross-lingual Fairness in Tokenization](https://arxiv.org/abs/2508.04796) - arXiv 2025
 
+[Train It and Forget It: Merge Lists are Unnecessary for BPE Inference in Language Models](https://arxiv.org/abs/2508.06621) - EMNLP 2025
+
 [Byte latent transformer: Patches scale better than tokens](https://arxiv.org/pdf/2412.09871) - ACL 2025
 
 [SuperBPE: Space Travel for Language Models](https://arxiv.org/abs/2503.13423) - COLM 2025
