@@ -1,4 +1,6 @@
-[Parity-Aware Byte-Pair Encoding: Improving Cross-lingual Fairness in Tokenization](https://arxiv.org/abs/2508.04796) - arXiv 2025
+[Back to Bytes: Revisiting Tokenization Through UTF-8](https://arxiv.org/abs/2510.16987) - arxiv 2025
+
+[Parity-Aware Byte-Pair Encoding: Improving Cross-lingual Fairness in Tokenization](https://arxiv.org/abs/2508.04796) - arxiv 2025
 
 [Train It and Forget It: Merge Lists are Unnecessary for BPE Inference in Language Models](https://arxiv.org/abs/2508.06621) - EMNLP 2025
 
