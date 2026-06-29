@@ -1,5 +1,3 @@
-[Back to Bytes: Revisiting Tokenization Through UTF-8](https://arxiv.org/abs/2510.16987) - arxiv 2025
-
 [Parity-Aware Byte-Pair Encoding: Improving Cross-lingual Fairness in Tokenization](https://arxiv.org/abs/2508.04796) - ACL 2026
 
 [Byte latent transformer: Patches scale better than tokens](https://arxiv.org/pdf/2412.09871) - ACL 2025
