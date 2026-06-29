@@ -4,7 +4,7 @@
 
 [SuperBPE: Space Travel for Language Models](https://arxiv.org/abs/2503.13423) - COLM 2025
 
-[Tokenizer Choice For LLM Training: Negligible or Crucial?](https://aclanthology.org/2024.findings-naacl.247.pdf) - NACCL Findings 2024
+[Tokenizer Choice For LLM Training: Negligible or Crucial?](https://aclanthology.org/2024.findings-naacl.247.pdf) - NAACL Findings 2024
 
 [BPE Gets Picky: Efficient Vocabulary Refinement During Tokenizer Training](https://aclanthology.org/2024.emnlp-main.925.pdf) - EMNLP 2024
 
