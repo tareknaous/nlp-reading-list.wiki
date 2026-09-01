@@ -1,0 +1,1 @@
+[Bridging Compute- and Data-Optimal Pretraining](https://arxiv.org/pdf/2607.25271) - arxiv 2026
